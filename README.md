@@ -1,0 +1,1 @@
+Linear Regression is a supervised learning algorithm used for regression tasks, where the input consists of one or more independent variables (features) and the output is a continuous dependent variable (target). The core idea is to fit a linear equation that minimizes the difference between the predicted and actual values
